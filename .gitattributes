@@ -1,0 +1,4 @@
+# Keep line endings consistent (stops "LF will be replaced by CRLF" warnings on Windows)
+* text=auto eol=lf
+*.webp binary
+*.png binary
