@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "swim-club",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "port": 3000
+    },
+    {
+      "name": "static-export-test",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "C:/Users/husss/AppData/Local/Temp/claude/s/270335029447/scratchpad/static.js",
+        "C:/Users/husss/swimming husain club v2/out"
+      ],
+      "port": 3100
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "Icons": {
+      "files": {
+        "alert.svg": {
+          "blob": "8049675d7ba35c7588f7f9f5bb3c3c1f",
+          "name": "alert.svg",
+          "size": 258,
+          "type": "image/svg+xml"
+        },
+        "back.svg": {
+          "blob": "b86009d0e082ff6384b3607502cf092e",
+          "name": "back.svg",
+          "size": 217,
+          "type": "image/svg+xml"
+        },
+        "cal.svg": {
+          "blob": "f35ae294750f71d0c6c769d7b7a464dc",
+          "name": "cal.svg",
+          "size": 278,
+          "type": "image/svg+xml"
+        },
+        "card.svg": {
+          "blob": "a42668831c300e206ab70d3c6cd57f3a",
+          "name": "card.svg",
+          "size": 265,
+          "type": "image/svg+xml"
+        },
+        "check.svg": {
+          "blob": "760b2554d622d617284ca20fb808ff52",
+          "name": "check.svg",
+          "size": 217,
+          "type": "image/svg+xml"
+        },
+        "clock.svg": {
+          "blob": "bd70d5a57cd3e67c9fb4dbfc6aa5ffd3",
+          "name": "clock.svg",
+          "size": 252,
+          "type": "image/svg+xml"
+        },
+        "cross.svg": {
+          "blob": "9c8f28ab2b50a6a0a17dadff01ff22f4",
+          "name": "cross.svg",
+          "size": 255,
+          "type": "image/svg+xml"
+        },
+        "full.svg": {
+          "blob": "c5e0c916ce0f94dd63dca5104da9cded",
+          "name": "full.svg",
+          "size": 307,
+          "type": "image/svg+xml"
+        },
+        "gift.svg": {
+          "blob": "d73a92fbab7b627c41c654d727cbf8e4",
+          "name": "gift.svg",
+          "size": 340,
+          "type": "image/svg+xml"
+        },
+        "lock.svg": {
+          "blob": "4dac7d8869cc19ade7b8e83f139f1a56",
+          "name": "lock.svg",
+          "size": 279,
+          "type": "image/svg+xml"
+        },
+        "minus.svg": {
+          "blob": "26b464a6edcba2bcc125690355f61ba7",
+          "name": "minus.svg",
+          "size": 210,
+          "type": "image/svg+xml"
+        },
+        "next.svg": {
+          "blob": "3a1a87a7664768c9e1d34d5f1f272dce",
+          "name": "next.svg",
+          "size": 215,
+          "type": "image/svg+xml"
+        },
+        "pen.svg": {
+          "blob": "da8a48404b8b035168d3ac80c7f7e0b2",
+          "name": "pen.svg",
+          "size": 278,
+          "type": "image/svg+xml"
+        },
+        "phone.svg": {
+          "blob": "f7a18156758659694a8accb184e0b964",
+          "name": "phone.svg",
+          "size": 265,
+          "type": "image/svg+xml"
+        },
+        "plus.svg": {
+          "blob": "72a95fb4f5e6d404e8542a66ad93575e",
+          "name": "plus.svg",
+          "size": 218,
+          "type": "image/svg+xml"
+        },
+        "shield.svg": {
+          "blob": "a2ba9008b38ba5ca7d42dce6767186a3",
+          "name": "shield.svg",
+          "size": 279,
+          "type": "image/svg+xml"
+        },
+        "spinner.svg": {
+          "blob": "81e7c60a348630763b2c0bf29bd027ce",
+          "name": "spinner.svg",
+          "size": 219,
+          "type": "image/svg+xml"
+        },
+        "sun.svg": {
+          "blob": "f0cfcd430cb46aad4ab11d687b7b182e",
+          "name": "sun.svg",
+          "size": 298,
+          "type": "image/svg+xml"
+        },
+        "users.svg": {
+          "blob": "c890b6cf003445d37c66840e626d4286",
+          "name": "users.svg",
+          "size": 329,
+          "type": "image/svg+xml"
+        },
+        "wave.svg": {
+          "blob": "cdda226624b3e66e6f55f1d5a66ff73d",
+          "name": "wave.svg",
+          "size": 318,
+          "type": "image/svg+xml"
+        }
+      },
+      "name": "Icons",
+      "order": [
+        "wave.svg",
+        "shield.svg",
+        "users.svg",
+        "cross.svg",
+        "clock.svg",
+        "gift.svg",
+        "cal.svg",
+        "back.svg",
+        "next.svg",
+        "plus.svg",
+        "minus.svg",
+        "check.svg",
+        "alert.svg",
+        "lock.svg",
+        "card.svg",
+        "phone.svg",
+        "pen.svg",
+        "full.svg",
+        "sun.svg",
+        "spinner.svg"
+      ],
+      "tile": "xs"
+    },
+    "Logos": {
+      "files": {
+        "hsc-lockup-on-navy.svg": {
+          "blob": "45bc2beae4eb81f56d99859953fbbef1",
+          "name": "hsc-lockup-on-navy.svg",
+          "size": 690,
+          "type": "image/svg+xml"
+        },
+        "hsc-mark.svg": {
+          "blob": "e5bd9e99154bd2f647296cf6d57905d0",
+          "name": "hsc-mark.svg",
+          "size": 425,
+          "type": "image/svg+xml"
+        }
+      },
+      "name": "Logos",
+      "order": [
+        "hsc-mark.svg",
+        "hsc-lockup-on-navy.svg"
+      ],
+      "tile": "l"
+    },
+    "Photos": {
+      "files": {
+        "team.webp": {
+          "blob": "625b9c98a6b8667f3afd809affb62497",
+          "name": "team.webp",
+          "size": 178836,
+          "type": "image/webp"
+        }
+      },
+      "name": "Photos",
+      "order": [
+        "team.webp"
+      ],
+      "tile": "l"
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-12-03T19:40:00Z",
+    "v": 1
+  },
+  "docs": {
+    "readme": "project/README.md",
+    "sections": []
+  },
+  "groups": [
+    "Logos",
+    "Icons",
+    "Photos"
+  ],
+  "lastChange": {
+    "at": "2026-12-03T19:40:00Z",
+    "by": "Claude",
+    "note": "Built from site/index.html and CRAFTS.md",
+    "via": "Claude Code"
+  },
+  "layout": "files",
+  "libraries": [],
+  "namespace": "HSC",
+  "sections": {},
+  "title": "HuSaiN Swimming Club"
+}
